@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,121 +13,92 @@
 <meta property="og:description" content="Applications web et sites en Laravel : gestion scolaire, média en ligne, mutuelles d'épargne, commerce et hébergement.">
 <meta property="og:image" content="https://langelot0210.github.io/img/partage.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#ffd2ad">
+<meta name="theme-color" content="#2a2c30">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.theme||"dark"}catch(e){}</script>
+<script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
+<div class="avance" aria-hidden="true"></div>
+<canvas id="particules" aria-hidden="true"></canvas>
 
-<header class="hero">
+<header class="barre">
   <nav aria-label="Navigation principale">
-    <a class="nom" href="#">Langelot</a>
+    <a class="nom" href="#haut">Bahati Elia Langelot</a>
     <div class="liens">
       <a href="#projets">Projets</a>
       <a href="#competences">Compétences</a>
       <a href="#parcours">Parcours</a>
       <a href="#contact">Contact</a>
     </div>
+    <button id="theme" type="button" aria-label="Changer de thème, clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lune" d="M20.500 14.500A9 9 0 0 1 9.500 3.500a9 9 0 1 0 11 11Z"/><path class="soleil" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm-1-6h2v4h-2Zm0 18h2v4h-2ZM1 11h4v2H1Zm18 0h4v2h-4ZM3.500 4.900l1.400-1.400 2.800 2.800-1.400 1.400Zm12.800 12.800 1.400-1.400 2.800 2.800-1.400 1.400ZM3.500 19.100l2.800-2.800 1.400 1.400-2.800 2.800ZM16.300 6.300l2.800-2.800 1.400 1.400-2.800 2.800Z"/></svg></button>
   </nav>
-
-  <div class="intro">
-    <h1>Bahati Elia Langelot</h1>
-    <p class="metier">Développeur Full Stack à Bukavu</p>
-    <p>Je conçois des applications web qui remplacent les cahiers, les reçus papier et les calculs refaits à la main, pour les écoles, les médias, les mutuelles et les commerces.</p>
-    <div class="actions">
-      <a class="btn plein" href="https://wa.me/243978663384">Écrire sur WhatsApp</a>
-      <a class="btn" href="#projets">Voir mes projets</a>
-    </div>
-  </div>
-
-  <!-- Le lac Kivu et les presqu'îles de Bukavu au lever du jour -->
-  <svg class="lac" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="eau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3a98c"/><stop offset=".35" stop-color="#4f9a9c"/><stop offset="1" stop-color="#0b4650"/></linearGradient>
-      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5a291"/><stop offset="1" stop-color="#f2b89d"/></linearGradient>
-      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a97f86"/><stop offset="1" stop-color="#cf9a8f"/></linearGradient>
-      <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f69"/><stop offset="1" stop-color="#1c5557"/></linearGradient>
-    </defs>
-    <circle cx="1130" cy="170" r="74" fill="#fff3dc"/>
-    <path fill="url(#m1)" d="M0 220C140 150 230 190 340 130S560 60 690 140s210 60 330 30 210-90 330-40 170 60 250 30V330H0Z"/>
-    <path fill="url(#m2)" d="M0 270c120-60 240-20 360-60s230-10 330 40 260 30 380-10 230-60 330-20 140 30 200 10V340H0Z"/>
-    <rect y="318" width="1600" height="302" fill="url(#eau)"/>
-    <g fill="#fff3dc"><path opacity=".85" d="M1060 332h140l-20 7h-100z"/><path opacity=".65" d="M1085 352h96l-14 6h-70z"/><path opacity=".5" d="M1050 376h150l-24 7h-104z"/><path opacity=".35" d="M1090 406h84l-12 6h-60z"/><path opacity=".25" d="M1070 440h120l-20 7h-84z"/></g>
-    <path fill="url(#m3)" d="M1600 262c-90-6-150 26-230 44s-150 22-220 58c120 16 270 18 450 14Z"/>
-    <path fill="#174a4d" d="M1600 330c-140 8-290 22-450 34 120 16 270 18 450 14Z"/>
-    <path fill="url(#m3)" d="M0 300c110-24 220 4 330 34s200 34 300 78c-190 26-420 28-630 20Z"/>
-    <path fill="#174a4d" d="M0 380c200-10 420 6 630 32-190 26-420 28-630 20Z"/>
-    <g fill="#ffe3c4"><path d="M120 338h26v18h-26zM168 346h20v16h-20zM214 340h30v20h-30zM274 354h22v16h-22zM330 360h28v16h-28zM392 374h20v14h-20zM1440 322h24v16h-24zM1494 316h28v18h-28zM1392 334h20v13h-20z"/></g>
-    <g fill="#ff5b3a"><path d="m115 338 18-13 18 13zM163 346l15-11 15 11zM209 340l20-14 20 14zM269 354l16-11 16 11zM325 360l19-13 19 13zM387 374l15-10 15 10zM1435 322l17-12 17 12zM1489 316l19-13 19 13zM1387 334l15-10 15 10z"/></g>
-    <g><path fill="#07343d" opacity=".45" d="M742 520h260l-50 16H790z"/><path fill="#5b2f2a" d="M730 486c80 20 200 20 284-4-14 28-40 40-70 40H800c-32 0-56-12-70-36Z"/><path fill="#ff5b3a" d="M730 486c80 20 200 20 284-4l-6 10c-80 20-190 20-272 4z"/><path fill="#5b2f2a" d="M866 330h6v164h-6z"/><path fill="#fff3dc" d="M878 338c60 40 84 90 88 142-30 8-60 10-88 10z"/><path fill="#ffd2ad" d="M860 356c-34 34-58 78-66 126 22 6 44 8 66 8z"/></g>
-    <g fill="none" stroke="#fff3dc" stroke-width="3" stroke-linecap="round" opacity=".3"><path d="M120 500h90M260 540h140M520 566h70M1120 500h110M1290 548h160M1040 580h80"/></g>
-  </svg>
 </header>
 
+<div class="page" id="haut">
+<aside aria-label="Profil">
+  <div class="portrait"><img src="img/langelot.webp" width="330" height="330" alt="Portrait de Bahati Elia Langelot en costume bleu"></div>
+  <div class="fiche">
+    <p class="qui">Bahati Elia Langelot</p>
+    <p class="bio">Développeur Full Stack et formateur en informatique</p>
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7Zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5Z"/></svg>Bukavu, Sud-Kivu, RDC</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-7l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 5v2h10V8Zm0 4v2h6v-2Z"/></svg>Français, swahili, anglais</li>
+      <li><a href="https://wa.me/243978663384"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm5.300 13.900c-.2.700-1.300 1.300-1.900 1.300-1.700.1-4-.900-6-2.900s-3.100-4.200-3-6c0-.7.600-1.700 1.300-1.900.5-.1.900 0 1.100.5l.7 1.700c.1.300 0 .6-.2.900l-.6.700c.8 1.600 2 2.700 3.500 3.400l.800-.8c.2-.2.500-.3.900-.2l1.700.8c.4.200.600.6.500 1.100Z"/></svg>WhatsApp</a></li>
+      <li><a href="mailto:eliasdavidlangelot@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.6l-10 6.200L2 6.600V6a1 1 0 0 1 1-1Zm-1 4v9a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V9l-10 6.200Z"/></svg>E-mail</a></li>
+      <li><a href="https://github.com/Langelot0210"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.100.700-.2.700-.5v-1.900c-2.800.6-3.400-1.200-3.400-1.200-.4-1.100-1.100-1.400-1.100-1.400-.9-.6.100-.6.100-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.100-.6.300-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.2-.4-1.200.1-2.600 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.600.7.700 1 1.600 1 2.700 0 3.900-2.300 4.700-4.600 5 .4.300.7.900.7 1.900V21c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg>GitHub</a></li>
+    </ul>
+  </div>
+</aside>
+
 <main id="contenu">
-<section id="projets" class="bande">
-  <h2>Projets</h2>
-  <p class="chapo">Trois sont en ligne et utilisables dès maintenant. Les trois autres sont en développement.</p>
-
-  <article class="projet vedette">
-    <a href="https://www.school-kit.com/"><img src="img/schoolkit.webp" width="1200" height="750" alt="Page d'accueil de School-Kit avec un aperçu du tableau de bord"></a>
-    <div>
-      <p class="etat ligne">En ligne</p>
-      <h3>School-Kit</h3>
-      <p>La gestion complète d'une école congolaise, du maternel aux humanités : cotes et bulletins officiels, frais et caisse, présences, horaires et paie. Chaque établissement a son propre espace.</p>
-      <p>Réalisé au sein de Joslans Technologies (TEC-J).</p>
-      <p class="tech">Laravel, Livewire, MySQL, temps réel avec Reverb, notifications push</p>
-      <a class="lien" href="https://www.school-kit.com/">Visiter school-kit.com</a>
-    </div>
-  </article>
-
-  <div class="grille">
-    <article class="projet">
-      <a href="https://www.juardc.net/"><img src="img/juardc.webp" width="1200" height="750" loading="lazy" alt="Rubrique Actualités du site Jua RDC"></a>
-      <p class="etat ligne">En ligne</p>
-      <h3>Jua RDC</h3>
-      <p>Un média d'actualité en quatre langues : articles, podcasts, vidéos, appels d'offres, newsletter et abonnements. Il s'installe sur le téléphone et se lit hors ligne.</p>
-      <p class="tech">Laravel 13, Livewire 4, MariaDB, PWA</p>
-      <a class="lien" href="https://www.juardc.net/">Visiter juardc.net</a>
-    </article>
-    <article class="projet">
-      <a href="https://mondabeilles.com/"><img src="img/mondabeilles.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de Monde d'Abeilles, centrale apicole"></a>
-      <p class="etat ligne">En ligne</p>
-      <h3>Monde d'Abeilles</h3>
-      <p>Le site d'une centrale apicole du Sud-Kivu : actions de terrain, produits, galerie, actualités et newsletter, avec un espace d'administration pour l'équipe.</p>
-      <p class="tech">Laravel 12, Livewire 4, MySQL</p>
-      <a class="lien" href="https://mondabeilles.com/">Visiter mondabeilles.com</a>
-    </article>
-    <article class="projet">
-      <img src="img/likilimba.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de Likilimba avec des aperçus sur ordinateur, tablette et téléphone">
-      <p class="etat">En développement</p>
-      <h3>Likilimba</h3>
-      <p>Les mutuelles et les tontines sans cahiers : cotisations, tours, cautions, prestations et reçus. Chaque organisation a sa propre base de données.</p>
-      <p class="tech">Laravel 13, Livewire 4, MariaDB, multi-organisation</p>
-    </article>
-    <article class="projet">
-      <img src="img/mj.webp" width="1200" height="750" loading="lazy" alt="Produits populaires de la boutique MJ Global Market">
-      <p class="etat">En développement</p>
-      <h3>MJ Global Market</h3>
-      <p>Une boutique en ligne de produits locaux et importés, qui affiche le prix total et le délai avant le paiement, puis suit la livraison étape par étape.</p>
-      <p class="tech">Laravel 13, Livewire 4, Tailwind CSS</p>
-    </article>
-    <article class="projet large">
-      <img src="img/webhost.webp" width="1200" height="750" loading="lazy" alt="Page publique de WebHost Manager">
-      <div>
-        <p class="etat">En développement</p>
-        <h3>WebHost Manager</h3>
-        <p>L'outil d'un hébergeur web : clients, domaines, commandes, renouvellements, factures PDF vérifiables et espace client. Les échéances déclenchent des rappels automatiques.</p>
-        <p class="tech">Laravel 13, Livewire 4, MySQL, API avec Sanctum</p>
-      </div>
-    </article>
+<section class="accueil">
+  <div id="scene"><button id="pause" type="button" aria-pressed="false">Arrêter l'animation</button></div>
+  <h1>Je conçois des applications web qui remplacent les cahiers et les reçus papier</h1>
+  <p class="chapo">Pour les écoles, les médias, les mutuelles et les commerces, depuis Bukavu.</p>
+  <div class="actions">
+    <a class="btn plein" href="https://wa.me/243978663384">Écrire sur WhatsApp</a>
+    <a class="btn" href="#projets">Voir mes projets</a>
   </div>
 </section>
 
-<section id="competences" class="bande lacbg">
+<section id="projets">
+  <h2>Projets</h2>
+  <p class="chapo">Trois sont en ligne et utilisables dès maintenant. Les trois autres sont en développement.</p>
+  <div class="pile">
+    <article class="projet"><div class="carte">
+      <div class="vue"><a href="https://www.school-kit.com/" tabindex="-1"><img src="img/schoolkit.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de School-Kit avec un aperçu du tableau de bord"></a></div>
+      <div class="texte"><p class="etat ligne">En ligne</p><h3>School-Kit</h3><p>La gestion complète d'une école congolaise, du maternel aux humanités : cotes et bulletins officiels, frais et caisse, présences, horaires et paie. Chaque établissement a son propre espace.</p><p>Réalisé au sein de Joslans Technologies (TEC-J).</p><p class="tech">Laravel, Livewire, MySQL, temps réel avec Reverb, notifications push</p><a class="lien" href="https://www.school-kit.com/">Visiter school-kit.com</a></div>
+    </div></article>
+    <article class="projet"><div class="carte">
+      <div class="vue"><a href="https://www.juardc.net/" tabindex="-1"><img src="img/juardc.webp" width="1200" height="750" loading="lazy" alt="Rubrique Actualités du site Jua RDC"></a></div>
+      <div class="texte"><p class="etat ligne">En ligne</p><h3>Jua RDC</h3><p>Un média d'actualité en quatre langues : articles, podcasts, vidéos, appels d'offres, newsletter et abonnements. Il s'installe sur le téléphone et se lit hors ligne.</p><p class="tech">Laravel 13, Livewire 4, MariaDB, PWA</p><a class="lien" href="https://www.juardc.net/">Visiter juardc.net</a></div>
+    </div></article>
+    <article class="projet"><div class="carte">
+      <div class="vue"><a href="https://mondabeilles.com/" tabindex="-1"><img src="img/mondabeilles.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de Monde d'Abeilles, centrale apicole"></a></div>
+      <div class="texte"><p class="etat ligne">En ligne</p><h3>Monde d'Abeilles</h3><p>Le site d'une centrale apicole du Sud-Kivu : actions de terrain, produits, galerie, actualités et newsletter, avec un espace d'administration pour l'équipe.</p><p class="tech">Laravel 12, Livewire 4, MySQL</p><a class="lien" href="https://mondabeilles.com/">Visiter mondabeilles.com</a></div>
+    </div></article>
+    <article class="projet"><div class="carte">
+      <div class="vue"><img src="img/likilimba.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de Likilimba avec des aperçus sur ordinateur, tablette et téléphone"></div>
+      <div class="texte"><p class="etat">En développement</p><h3>Likilimba</h3><p>Les mutuelles et les tontines sans cahiers : cotisations, tours, cautions, prestations et reçus. Chaque organisation a sa propre base de données.</p><p class="tech">Laravel 13, Livewire 4, MariaDB, multi-organisation</p></div>
+    </div></article>
+    <article class="projet"><div class="carte">
+      <div class="vue"><img src="img/mj.webp" width="1200" height="750" loading="lazy" alt="Produits populaires de la boutique MJ Global Market"></div>
+      <div class="texte"><p class="etat">En développement</p><h3>MJ Global Market</h3><p>Une boutique en ligne de produits locaux et importés, qui affiche le prix total et le délai avant le paiement, puis suit la livraison étape par étape.</p><p class="tech">Laravel 13, Livewire 4, Tailwind CSS</p></div>
+    </div></article>
+    <article class="projet"><div class="carte">
+      <div class="vue"><img src="img/webhost.webp" width="1200" height="750" loading="lazy" alt="Page publique de WebHost Manager"></div>
+      <div class="texte"><p class="etat">En développement</p><h3>WebHost Manager</h3><p>L'outil d'un hébergeur web : clients, domaines, commandes, renouvellements, factures PDF vérifiables et espace client. Les échéances déclenchent des rappels automatiques.</p><p class="tech">Laravel 13, Livewire 4, MySQL, API avec Sanctum</p></div>
+    </div></article>
+    </div>
+</section>
+
+<section id="competences">
   <h2>Compétences</h2>
+  <div id="sphere" aria-hidden="true"></div>
   <dl>
     <div><dt>Web</dt><dd>Laravel (sites et API), Livewire, Tailwind CSS, applications installables et notifications push</dd></div>
     <div><dt>Données</dt><dd>MySQL et MariaDB, applications qui servent plusieurs organisations, factures et reçus PDF</dd></div>
@@ -138,7 +109,7 @@
   </dl>
 </section>
 
-<section id="parcours" class="bande">
+<section id="parcours">
   <h2>Parcours</h2>
   <div class="colonnes">
     <div>
@@ -167,16 +138,16 @@
     </div>
   </div>
 </section>
-</main>
 
-<footer id="contact" class="bande corail">
+<section id="contact">
   <h2>Un projet, un poste, une question ?</h2>
   <p class="chapo">Écrivez-moi en français, en swahili ou en anglais.</p>
   <div class="actions">
     <a class="btn plein" href="https://wa.me/243978663384">WhatsApp : +243 978 663 384</a>
     <a class="btn" href="mailto:eliasdavidlangelot@gmail.com">eliasdavidlangelot@gmail.com</a>
   </div>
-  <p class="fin">Bahati Elia Langelot, Bukavu, Sud-Kivu, République démocratique du Congo. <a href="https://github.com/Langelot0210">GitHub</a></p>
-</footer>
+</section>
+</main>
+</div>
 </body>
 </html>
