@@ -9,8 +9,8 @@ const TEXTE = racine.lang === 'en' ? ['Stop the animation', 'Resume the animatio
 
 /* ---------- Particules : elles s'assemblent en mots, éclatent, puis en forment d'autres ---------- */
 const toile = $('#particules'), ctx = toile.getContext('2d'), scene = $('#scene');
-const MOTS = ['Langelot', '</>', 'Laravel', 'Java', 'Flutter', 'Bukavu'];
-let L, H, zone, points = [], cibles = [], mot = 0, couleurs = [], dernier = 0, visible = true;
+const MOTS = ['IoT', 'Langelot', '</>', 'Laravel', 'Java', 'Flutter'];
+let L, H, zone, points = [], cibles = [], mot = calme ? 1 : 0, couleurs = [], dernier = 0, visible = true;
 const curseur = { x: -9999, y: -9999 };
 
 const lireCouleurs = () => {
@@ -93,7 +93,7 @@ function dessiner() {
 
 /* ---------- Sphère des technologies : tourne seule, se lance au doigt ou à la souris ---------- */
 const sphere = $('#sphere');
-const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java SE', 'Flutter', 'Java EE', 'Tauri', 'React', 'Dart', 'Java Swing', 'Reverb', 'Sanctum', 'PWA', racine.lang === 'en' ? 'REST API' : 'API REST', 'Pest', 'Git', 'Photoshop', 'JavaScript'];
+const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java SE', 'Flutter', 'Java EE', 'Tauri', 'React', 'Dart', 'Java Swing', 'Reverb', 'Sanctum', 'PWA', racine.lang === 'en' ? 'REST API' : 'API REST', 'Pest', 'Git', 'IoT', racine.lang === 'en' ? 'Electronics' : 'Électronique', 'Photoshop', 'JavaScript'];
 const boules = TECHNOS.map((t, i) => {
   const e = document.createElement('span'); e.textContent = t; sphere.append(e);
   const y = 1 - 2 * (i + .5) / TECHNOS.length, r = Math.sqrt(1 - y * y), a = i * 2.39996;
