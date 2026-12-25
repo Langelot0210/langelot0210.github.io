@@ -59,6 +59,7 @@ section{padding-block:clamp(48px,6vw,84px)}
 html:not(.js) #scene,html:not(.js) #sphere,html:not(.js) #theme{display:none}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:2px solid var(--accent);border-radius:8px;font-weight:700;text-decoration:none;overflow-wrap:anywhere;transition:transform .2s,background .2s,color .2s;background:var(--fond)}
+.btn svg{width:22px;flex:none;margin-right:8px;fill:currentColor}
 .btn:hover{transform:translateY(-3px)}
 .btn.plein,.btn:hover{background:var(--accent);color:var(--surplein)}
 
