@@ -93,7 +93,7 @@ function dessiner() {
 
 /* ---------- Sphère des technologies : tourne seule, se lance au doigt ou à la souris ---------- */
 const sphere = $('#sphere');
-const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java SE', 'Flutter', 'Java EE', 'Tauri', 'React', 'Dart', 'Java Swing', 'Reverb', 'Sanctum', 'PWA', racine.lang === 'en' ? 'REST API' : 'API REST', 'Pest', 'Git', 'IoT', racine.lang === 'en' ? 'Electronics' : 'Électronique', 'Photoshop', 'JavaScript'];
+const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java SE', 'Flutter', 'Java EE', 'Tauri', 'React', 'Dart', 'Java Swing', 'Reverb', 'Sanctum', 'PWA', racine.lang === 'en' ? 'REST API' : 'API REST', 'Pest', 'Git', 'IoT', 'Arduino', 'ESP32', racine.lang === 'en' ? 'Electronics' : 'Électronique', 'Photoshop', 'JavaScript'];
 const boules = TECHNOS.map((t, i) => {
   const e = document.createElement('span'); e.textContent = t; sphere.append(e);
   const y = 1 - 2 * (i + .5) / TECHNOS.length, r = Math.sqrt(1 - y * y), a = i * 2.39996;
