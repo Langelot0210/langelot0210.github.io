@@ -6,6 +6,9 @@
 <title>Bahati Elia Langelot, développeur Full Stack à Bukavu</title>
 <meta name="description" content="Développeur Full Stack à Bukavu, en RDC. Applications web et sites en Laravel : gestion scolaire, média en ligne, mutuelles d'épargne, commerce et hébergement.">
 <link rel="canonical" href="https://langelot0210.github.io/">
+<link rel="alternate" hreflang="fr" href="https://langelot0210.github.io/">
+<link rel="alternate" hreflang="en" href="https://langelot0210.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://langelot0210.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://langelot0210.github.io/">
@@ -34,6 +37,7 @@
       <a href="#parcours">Parcours</a>
       <a href="#contact">Contact</a>
     </div>
+    <a class="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <button id="theme" type="button" aria-label="Changer de thème, clair ou sombre"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lune" d="M20.500 14.500A9 9 0 0 1 9.500 3.500a9 9 0 1 0 11 11Z"/><path class="soleil" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm-1-6h2v4h-2Zm0 18h2v4h-2ZM1 11h4v2H1Zm18 0h4v2h-4ZM3.500 4.900l1.400-1.400 2.800 2.800-1.400 1.400Zm12.800 12.800 1.400-1.400 2.800 2.800-1.400 1.400ZM3.500 19.100l2.800-2.800 1.400 1.400-2.800 2.800ZM16.300 6.300l2.800-2.800 1.400 1.400-2.800 2.800Z"/></svg></button>
   </nav>
 </header>
@@ -67,7 +71,7 @@
 
 <section id="projets">
   <h2>Projets</h2>
-  <p class="chapo">Trois sont en ligne et utilisables dès maintenant. Les trois autres sont en développement.</p>
+  <p class="chapo">Quatre sont en ligne et utilisables dès maintenant. Les deux autres sont en développement.</p>
   <div class="pile">
     <article class="projet"><div class="carte">
       <div class="vue"><a href="https://www.school-kit.com/" tabindex="-1"><img src="img/schoolkit.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de School-Kit avec un aperçu du tableau de bord"></a></div>
@@ -82,16 +86,16 @@
       <div class="texte"><p class="etat ligne">En ligne</p><h3>Monde d'Abeilles</h3><p>Le site d'une centrale apicole du Sud-Kivu : actions de terrain, produits, galerie, actualités et newsletter, avec un espace d'administration pour l'équipe.</p><p class="tech">Laravel 12, Livewire 4, MySQL</p><a class="lien" href="https://mondabeilles.com/">Visiter mondabeilles.com</a></div>
     </div></article>
     <article class="projet"><div class="carte">
+      <div class="vue"><a href="https://webhostmanager.school-kit.com/" tabindex="-1"><img src="img/webhost.webp" width="1200" height="750" loading="lazy" alt="Page publique de WebHost Manager"></a></div>
+      <div class="texte"><p class="etat ligne">En ligne</p><h3>WebHost Manager</h3><p>L'outil d'un hébergeur web : clients, domaines, commandes, renouvellements, factures PDF vérifiables et espace client. Les échéances déclenchent des rappels automatiques.</p><p class="tech">Laravel 13, Livewire 4, MySQL, API avec Sanctum</p><a class="lien" href="https://webhostmanager.school-kit.com/">Visiter webhostmanager.school-kit.com</a></div>
+    </div></article>
+    <article class="projet"><div class="carte">
       <div class="vue"><img src="img/likilimba.webp" width="1200" height="750" loading="lazy" alt="Page d'accueil de Likilimba avec des aperçus sur ordinateur, tablette et téléphone"></div>
       <div class="texte"><p class="etat">En développement</p><h3>Likilimba</h3><p>Les mutuelles et les tontines sans cahiers : cotisations, tours, cautions, prestations et reçus. Chaque organisation a sa propre base de données.</p><p class="tech">Laravel 13, Livewire 4, MariaDB, multi-organisation</p></div>
     </div></article>
     <article class="projet"><div class="carte">
       <div class="vue"><img src="img/mj.webp" width="1200" height="750" loading="lazy" alt="Produits populaires de la boutique MJ Global Market"></div>
       <div class="texte"><p class="etat">En développement</p><h3>MJ Global Market</h3><p>Une boutique en ligne de produits locaux et importés, qui affiche le prix total et le délai avant le paiement, puis suit la livraison étape par étape.</p><p class="tech">Laravel 13, Livewire 4, Tailwind CSS</p></div>
-    </div></article>
-    <article class="projet"><div class="carte">
-      <div class="vue"><img src="img/webhost.webp" width="1200" height="750" loading="lazy" alt="Page publique de WebHost Manager"></div>
-      <div class="texte"><p class="etat">En développement</p><h3>WebHost Manager</h3><p>L'outil d'un hébergeur web : clients, domaines, commandes, renouvellements, factures PDF vérifiables et espace client. Les échéances déclenchent des rappels automatiques.</p><p class="tech">Laravel 13, Livewire 4, MySQL, API avec Sanctum</p></div>
     </div></article>
     </div>
 </section>
@@ -100,9 +104,9 @@
   <h2>Compétences</h2>
   <div id="sphere" aria-hidden="true"></div>
   <dl>
-    <div><dt>Web</dt><dd>Laravel (sites et API), Livewire, Tailwind CSS, applications installables et notifications push</dd></div>
+    <div><dt>Web</dt><dd>Laravel (sites et API), Livewire, Java EE, Tailwind CSS, applications installables et notifications push</dd></div>
     <div><dt>Données</dt><dd>MySQL et MariaDB, applications qui servent plusieurs organisations, factures et reçus PDF</dd></div>
-    <div><dt>Mobile et bureau</dt><dd>React Native et Java pour le mobile, React et Tauri pour le bureau</dd></div>
+    <div><dt>Mobile et bureau</dt><dd>Mobile : Flutter (Dart), React Native et Java. Bureau : Java SE (Standard) avec Swing, React et Tauri</dd></div>
     <div><dt>Sécurité et qualité</dt><dd>Rôles et permissions, double authentification, tests automatisés</dd></div>
     <div><dt>Formation</dt><dd>Programmation, maintenance informatique, outils bureautiques, accompagnement des utilisateurs</dd></div>
     <div><dt>Design et bureautique</dt><dd>Photoshop, Word, Excel, PowerPoint, documentation technique</dd></div>

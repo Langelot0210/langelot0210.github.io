@@ -5,10 +5,11 @@ const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const souris = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const borne = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 let fige = calme;
+const TEXTE = racine.lang === 'en' ? ['Stop the animation', 'Resume the animation'] : ["Arrêter l'animation", "Reprendre l'animation"];
 
 /* ---------- Particules : elles s'assemblent en mots, éclatent, puis en forment d'autres ---------- */
 const toile = $('#particules'), ctx = toile.getContext('2d'), scene = $('#scene');
-const MOTS = ['Langelot', '</>', 'Laravel', 'Bukavu'];
+const MOTS = ['Langelot', '</>', 'Laravel', 'Java', 'Flutter', 'Bukavu'];
 let L, H, zone, points = [], cibles = [], mot = 0, couleurs = [], dernier = 0, visible = true;
 const curseur = { x: -9999, y: -9999 };
 
@@ -92,7 +93,7 @@ function dessiner() {
 
 /* ---------- Sphère des technologies : tourne seule, se lance au doigt ou à la souris ---------- */
 const sphere = $('#sphere');
-const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java', 'Tauri', 'React', 'Reverb', 'Sanctum', 'PWA', 'API REST', 'Pest', 'Git', 'Photoshop', 'JavaScript'];
+const TECHNOS = ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'React Native', 'MariaDB', 'Java SE', 'Flutter', 'Java EE', 'Tauri', 'React', 'Dart', 'Java Swing', 'Reverb', 'Sanctum', 'PWA', racine.lang === 'en' ? 'REST API' : 'API REST', 'Pest', 'Git', 'Photoshop', 'JavaScript'];
 const boules = TECHNOS.map((t, i) => {
   const e = document.createElement('span'); e.textContent = t; sphere.append(e);
   const y = 1 - 2 * (i + .5) / TECHNOS.length, r = Math.sqrt(1 - y * y), a = i * 2.39996;
@@ -168,7 +169,8 @@ function boucle(t) {
   if (aDefile) { aDefile = false; defiler(); }
   if (!fige) {
     if (visible) {
-      if (t - dernier > 5200) { if (dernier) { mot = (mot + 1) % MOTS.length; eclater(); viser(mot); } dernier = t; }
+      if (!dernier) dernier = t;
+      if (t - dernier > 4000) { mot = (mot + 1) % MOTS.length; eclater(); viser(mot); dernier = t; }
       avancer(k); dessiner();
     }
     if (sphereVisible) tourner(k);
@@ -180,7 +182,7 @@ function boucle(t) {
 const pause = $('#pause');
 pause.addEventListener('click', () => {
   fige = !fige; racine.classList.toggle('fige', fige);
-  pause.setAttribute('aria-pressed', fige); pause.textContent = fige ? "Reprendre l'animation" : "Arrêter l'animation";
+  pause.setAttribute('aria-pressed', fige); pause.textContent = TEXTE[+fige];
 });
 const theme = $('#theme');
 theme.addEventListener('click', () => {

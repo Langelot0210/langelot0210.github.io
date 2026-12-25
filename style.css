@@ -24,12 +24,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 .barre{position:sticky;top:0;z-index:5;background:var(--fond);border-bottom:1px solid var(--trait)}
 nav,.page{max-width:1280px;margin-inline:auto;padding-inline:max(4vw,18px)}
-nav{display:flex;align-items:center;gap:clamp(20px,4vw,56px);min-height:64px}
+nav{display:flex;align-items:center;gap:clamp(14px,3vw,44px);min-height:64px}
 .nom{font-size:21px;font-weight:700;text-decoration:none;padding-block:10px}
 .liens{display:flex;gap:clamp(16px,2.500vw,34px);margin-right:auto}
 .liens a{position:relative;text-decoration:none;padding-block:10px}
 .liens a::after{content:"";position:absolute;inset:auto 0 6px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:0 0;transition:transform .3s}
 .liens a:hover::after,.liens a[aria-current]::after{transform:none}
+.langue{flex:none;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--trait);border-radius:8px;font-weight:700;font-size:15px;text-decoration:none}
+.langue:hover{border-color:var(--accent);color:var(--accent)}
 #theme{flex:none;width:44px;height:44px;border:0;background:none;padding:10px;border-radius:50%}
 #theme svg{width:24px;fill:currentColor;display:block;transition:transform .5s}
 #theme:hover svg{transform:rotate(40deg)}
@@ -97,7 +99,7 @@ dd{margin:0;color:var(--doux)}
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 
 @media(max-width:900px){
-  nav{flex-wrap:wrap;gap:0 20px;padding-block:4px}
+  nav{flex-wrap:wrap;gap:0 10px;padding-block:4px}
   .nom{margin-right:auto}
   .liens{order:1;width:100%;justify-content:space-between;gap:8px;font-size:clamp(14px,4.200vw,17px)}
   html{scroll-padding-top:120px}
