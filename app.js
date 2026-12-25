@@ -9,8 +9,8 @@ const TEXTE = racine.lang === 'en' ? ['Stop the animation', 'Resume the animatio
 
 /* ---------- Particules : elles s'assemblent en mots, éclatent, puis en forment d'autres ---------- */
 const toile = $('#particules'), ctx = toile.getContext('2d'), scene = $('#scene');
-const MOTS = ['IoT', 'Langelot', '</>', 'Laravel', 'Java', 'Flutter'];
-let L, H, zone, points = [], cibles = [], mot = calme ? 1 : 0, couleurs = [], dernier = 0, visible = true;
+const MOTS = ['Langelot', 'IoT', '</>', 'Laravel', 'Java', 'Flutter'];
+let L, H, zone, points = [], cibles = [], mot = 0, couleurs = [], dernier = 0, visible = true;
 const curseur = { x: -9999, y: -9999 };
 
 const lireCouleurs = () => {
