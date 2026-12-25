@@ -57,7 +57,7 @@ function dimensionner() {
   zone = { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height - 30 };
   L = racine.clientWidth; H = Math.max(innerHeight, zone.y + r.height + 40);
   toile.width = L * dpr; toile.height = H * dpr;
-  toile.style.width = L + 'px'; toile.style.height = H + 'px';
+  toile.style.height = H + 'px';
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const n = L < 700 ? 2600 : 7000, libres = L < 700 ? 40 : 110;
   points = Array.from({ length: n + libres }, (_, i) => ({
@@ -201,11 +201,11 @@ theme.addEventListener('click', () => {
 
 const vueSphere = new IntersectionObserver(e => { sphereVisible = e[e.length - 1].isIntersecting; });
 vueSphere.observe(sphere);
-let largeur = innerWidth, minuterie;
+let largeur = racine.clientWidth, minuterie;
 addEventListener('resize', () => {
   aDefile = true;
-  if (innerWidth === largeur) return;
-  largeur = innerWidth; clearTimeout(minuterie); minuterie = setTimeout(() => { dimensionner(); tourner(0); }, 150);
+  if (racine.clientWidth === largeur) return;
+  largeur = racine.clientWidth; clearTimeout(minuterie); minuterie = setTimeout(() => { dimensionner(); tourner(0); }, 150);
 });
 lireCouleurs(); tourner(0);
 const demarrer = () => { dimensionner(); aDefile = true; requestAnimationFrame(boucle); };
